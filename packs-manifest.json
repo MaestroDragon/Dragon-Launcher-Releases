@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "updated_at": 1795987587758,
+  "updated_at": 1797148685378,
   "packs": {
     "Backrooms Found Footage": {
       "archive": "dragon-pack-backrooms-found-footage.zip",
-      "url": "https://github.com/MaestroDragon/Dragon-Launcher-Packs/releases/download/packs-2026-11-29/dragon-pack-backrooms-found-footage.zip",
+      "url": "https://github.com/MaestroDragon/Dragon-Launcher-Packs/releases/download/packs-2026-12-13/dragon-pack-backrooms-found-footage.zip",
       "size": 229477430,
-      "sha256": "7e3bd2a38067b6fa527377ff5553c501883a7f9beaedeecb1d21a82bb38418f2",
+      "sha256": "04c3ff523df5db49a8dbe1803cb7571dff88b5fb4237741d70dadbb7f5597f0e",
       "mods_folder": "Backrooms Found Footage",
       "fancy_folder": null
     },
     "EXTREME INFFECTION MC": {
       "archive": "dragon-pack-extreme-inffection-mc.zip",
-      "url": "https://github.com/MaestroDragon/Dragon-Launcher-Packs/releases/download/packs-2026-11-29/dragon-pack-extreme-inffection-mc.zip",
+      "url": "https://github.com/MaestroDragon/Dragon-Launcher-Packs/releases/download/packs-2026-12-13/dragon-pack-extreme-inffection-mc.zip",
       "size": 195308884,
       "sha256": "e077655d70833b54e1a290f0f229a7b3433eca8290fc1510bb633baa7bf02b4e",
       "mods_folder": "EXTREME INFFECTION MC",
@@ -20,17 +20,17 @@
     },
     "UmbrellaGame1": {
       "archive": "dragon-pack-umbrellagame1.zip",
-      "url": "https://github.com/MaestroDragon/Dragon-Launcher-Packs/releases/download/packs-2026-11-29/dragon-pack-umbrellagame1.zip",
+      "url": "https://github.com/MaestroDragon/Dragon-Launcher-Packs/releases/download/packs-2026-12-13/dragon-pack-umbrellagame1.zip",
       "size": 226339694,
-      "sha256": "e212e57794d010e0ec91b2bf2194b14a9df50259ff94130e544119c1d3ce1fc9",
+      "sha256": "a763c0bad4432544aa52075a7d1957ff0932e7e29f45d37f8ec970e95f53fcd8",
       "mods_folder": "UmbrellaGame1",
       "fancy_folder": "UmbrellaGame1"
     },
     "Umbrella Game 2": {
       "archive": "dragon-pack-umbrella-game-2.zip",
-      "url": "https://github.com/MaestroDragon/Dragon-Launcher-Packs/releases/download/packs-2026-11-29/dragon-pack-umbrella-game-2.zip",
-      "size": 361899326,
-      "sha256": "405ddd68518854cf9a6af5ca97ad82565564c82c14760fa35b091384e53fc320",
+      "url": "https://github.com/MaestroDragon/Dragon-Launcher-Packs/releases/download/packs-2026-12-13/dragon-pack-umbrella-game-2.zip",
+      "size": 361899967,
+      "sha256": "ae8d869cbb08f25e03b031e840e5a76bf7d4add07ef294c1fd2a30c1ab8b33e0",
       "mods_folder": "UmbrellaGame2",
       "fancy_folder": "UmbrellaGame2"
     }
