@@ -1,14 +1,12 @@
 {
     "schema_version": 2,
-    "updated_at": 1797562950193,
+    "updated_at": 1797563390297,
     "versions": {
         "Backrooms Found Footage": true,
         "DragonGamess": true,
         "EXTREME INFFECTION MC": true,
-        "Umbrella Game 2": false,
+        "Umbrella Game 2": true,
         "UmbrellaGame1": true
     },
-    "unlock_at": {
-        "Umbrella Game 2": 1797706800000
-    }
+    "unlock_at": {}
 }
