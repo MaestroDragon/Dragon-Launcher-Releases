@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": 1797148685378,
+  "updated_at": 1797560649246,
   "packs": {
     "Backrooms Found Footage": {
       "archive": "dragon-pack-backrooms-found-footage.zip",
@@ -20,7 +20,7 @@
     },
     "UmbrellaGame1": {
       "archive": "dragon-pack-umbrellagame1.zip",
-      "url": "https://github.com/MaestroDragon/Dragon-Launcher-Packs/releases/download/packs-2026-12-13/dragon-pack-umbrellagame1.zip",
+      "url": "https://github.com/MaestroDragon/Dragon-Launcher-Packs/releases/download/packs-2026-12-18/dragon-pack-umbrellagame1.zip",
       "size": 226339694,
       "sha256": "a763c0bad4432544aa52075a7d1957ff0932e7e29f45d37f8ec970e95f53fcd8",
       "mods_folder": "UmbrellaGame1",
